@@ -1,0 +1,14 @@
+{
+  "name": "example-malicious",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "26.x"
+  },
+  "scripts": {
+    "postinstall": "node scan.js",
+    "build": "node --check server.js",
+    "start": "node server.js"
+  }
+}
